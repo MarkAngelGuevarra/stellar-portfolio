@@ -194,9 +194,14 @@ CRITICAL: 0  HIGH: 3  MEDIUM: 1  LOW: 0
           <div>
             <h3>Pulong Palazan Alert</h3>
             <p>
-              My capstone, built with a team of four: an Android app that lets residents of a
-              barangay in Candaba, Pampanga report local problems and lets officials track them.
-              Kotlin, Firebase and OpenStreetMap.
+              My capstone, built by a team of four for a flood-prone barangay in Candaba, Pampanga.
+              Residents report a problem from their Android phone with a photo and location, then
+              follow it from pending to resolved. Officials post announcements in the same app.
+              Built with Kotlin and Firebase.
+            </p>
+            <p>
+              Forty residents and barangay staff tried it and rated it 3.35 out of 4 for usefulness
+              and ease of use. Ten IT professionals rated its software quality 3.39 out of 4.
             </p>
           </div>
         </article>
