@@ -37,6 +37,7 @@ export const timeline = [
 ];
 
 export const events = [
+  ['Nov 2026', 'Student hackathon judge and technical facilitator, Cryptita Plays Builders Workshop, STI College Global City'],
   ['Nov 2026', 'Panel speaker and exhibitor, Blockchain Campus Conference, University of Makati'],
   ['Jul 2026', 'Finalist submission, APAC Stellar Demo Day Manila'],
   ['Jan 2026', 'University delegate, Cisco Networking Academy Student Congress'],
