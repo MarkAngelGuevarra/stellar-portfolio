@@ -20,7 +20,7 @@ function FadeInSection(props) {
           if (domRef.current) observer.unobserve(domRef.current);
         }
       });
-    }, { threshold: 0.1 });
+    }, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
     
     if (domRef.current) {
       observer.observe(domRef.current);
@@ -282,13 +282,13 @@ function App() {
                 sequence={[
                   '> Founder & Lead Web3 Architect @ GigPay (Stellar Instawards)_',
                   1500,
-                  '> IT Operations & Security Intern @ Telework PH_',
+                  '> 600-hour IT Ops & Security Internship @ Telework PH_',
                   1500,
                   '> Cybersecurity & Threat Analyst_',
                   1500,
                   '> Qualys & Fortinet Certified Specialist_',
                   1500,
-                  '> Cisco & AWS Certified Professional_',
+                  '> AWS Academy Graduate, Cisco NetAcad Trained_',
                   1500,
                 ]}
                 wrapper="span"
@@ -320,7 +320,7 @@ function App() {
                 Welcome! I'm <strong>Mark Angel Guevarra</strong>, a passionate Information Technology professional specializing in Cybersecurity, Network Administration, Vulnerability Management, and IT Automation. With a strong foundation in building secure, scalable systems, I thrive at the intersection of enterprise infrastructure and technical innovation.
               </p>
               <p>
-                I hold a Bachelor of Science in Information Technology and am driven by continuous learning—having earned 22 industry-recognized certifications from global tech leaders like <strong>Qualys, Fortinet, Google, Cisco, AWS, and Microsoft</strong>. Currently contributing as an <strong>IT Operations & Security Intern at Telework PH</strong>, I actively apply my skills across enterprise hardware, Slack-driven helpdesk triage, vulnerability remediation, and network defense to create resilient digital environments.
+                I'm a graduating Bachelor of Science in Information Technology student at Baliuag University, driven by continuous learning—having earned 24 certificates from global tech leaders like <strong>Qualys, Fortinet, Google, Cisco, AWS, and Microsoft</strong>. I completed a <strong>600-hour IT Operations & Security internship at Telework PH</strong>, working on workstation hardware, Slack-driven helpdesk triage, user access, patching, and network troubleshooting.
               </p>
             </div>
           </section>
@@ -335,8 +335,17 @@ function App() {
                 <div className="timeline-dot"></div>
                 <div className="timeline-content glass-panel">
                   <h3>IT Operations & Security Intern</h3>
-                  <span className="timeline-date">Telework PH • Aug 2026 – Present</span>
-                  <p>Supporting enterprise IT operations, hardware diagnostics, desktop provisioning, Slack helpdesk triage, and network troubleshooting in a fast-paced BPO environment.</p>
+                  <span className="timeline-date">Telework PH • Aug 2026 – Dec 2026 • 600 hours completed</span>
+                  <p>Supported IT operations, hardware diagnostics, desktop provisioning, Slack helpdesk triage, and network troubleshooting in a fast-paced BPO environment.</p>
+                </div>
+              </div>
+
+              <div className="timeline-item">
+                <div className="timeline-dot"></div>
+                <div className="timeline-content glass-panel">
+                  <h3>Hackathon Judge & Technical Facilitator</h3>
+                  <span className="timeline-date">Cryptita Plays Builders Workshop • STI College Global City • Nov 2026</span>
+                  <p>Scored 10 student teams as the GigPay judge in the Build for Impact: AI × Blockchain Challenge, and guided students through building on Stellar with Soroban and Rust.</p>
                 </div>
               </div>
 
@@ -578,6 +587,7 @@ function App() {
             </div>
 
             {/* Verification Box */}
+            {activeCert.badgeId && (
             <div className="cert-verification-card">
               <div className="cert-verification-top">
                 <div className="credential-label-wrap">
@@ -614,6 +624,7 @@ function App() {
                 </a>
               )}
             </div>
+            )}
 
             <div className="project-modal-footer">
               <button className="btn-secondary clickable-card" onClick={closeCertModal}>

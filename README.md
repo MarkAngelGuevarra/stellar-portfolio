@@ -6,7 +6,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![CSS3](https://img.shields.io/badge/CSS3-Modern_Glassmorphism-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://www.w3.org/Style/CSS/)
 
-A modern, high-performance personal portfolio and interactive technical showcase built for **Mark Angel Guevarra** (Cybersecurity Analyst, Network Administrator & Web3 Developer). Showcases 22 industry certifications, featured blockchain & enterprise network engineering projects, interactive verification modals, dynamic particle canvas animations, and full mobile optimization.
+A modern, high-performance personal portfolio and interactive technical showcase built for **Mark Angel Guevarra** (Cybersecurity Analyst, Network Administrator & Web3 Developer). Showcases 24 certificates, featured blockchain & enterprise network engineering projects, interactive verification modals, dynamic particle canvas animations, and full mobile optimization.
 
 ---
 
@@ -17,7 +17,7 @@ A modern, high-performance personal portfolio and interactive technical showcase
 * **Mobile Responsive Navigation:** Accessible animated hamburger menu and mobile dropdown drawer for fluid viewing across smartphones and tablets.
 * **Touch & Coarse Pointer Optimization:** Intelligent pointer handling with automatic cursor fallbacks on touch/mobile devices for native scrolling performance.
 * **Modular Data Architecture:** Clean separation of concerns with isolated data layers in `src/data/` for projects, certifications, and skills.
-* **Live Certification Verification:** Modal showcase containing credential verification IDs, direct issuer links (Credly, Qualys, Certiport), exam rigor metrics, and validated competencies across 22 credentials.
+* **Live Certification Verification:** Modal showcase containing credential verification IDs, direct issuer links (Credly, Qualys, Certiport), exam rigor metrics, and validated competencies across 24 credentials.
 * **Featured Projects Showcase:** Interactive project cards with technology stack badges, repository/live links, and screenshot galleries for **SorobanAuditor**, **KlassPay**, **GigPay**, **Enterprise Cisco Network Topologies**, and more.
 * **Direct Contact Gateway:** Integrated secure contact form with instant AJAX feedback.
 * **ATS Resume Generator:** Direct link to ATS-compliant Harvard format resume.
@@ -51,7 +51,7 @@ stellar-portfolio/
 ├── src/
 │   ├── assets/                # Static brand logos & hero art
 │   ├── data/                  # Decoupled static datasets
-│   │   ├── certs.js           # 22 verified certifications & credentials
+│   │   ├── certs.js           # 24 verified certifications & credentials
 │   │   ├── projects.js        # Featured engineering projects & galleries
 │   │   └── skills.js          # Categorized technical competencies & SVGs
 │   ├── App.css                # Responsive styles, glassmorphism & animations

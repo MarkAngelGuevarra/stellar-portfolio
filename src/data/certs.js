@@ -1,5 +1,19 @@
 export const certData = [
   {
+    id: 'fortinet-nse3',
+    title: 'Fortinet NSE 3 Certified in Cybersecurity',
+    issuer: 'Fortinet',
+    image: '/certs/fortinet-nse3.png',
+    modalImage: '/certs/fortinet-nse3-full.png',
+    issueDate: 'August 2026 (valid to August 2028)',
+    description: 'Validates the ability to run high-level operations on a FortiGate device, covering the fundamentals of operating its most common features.',
+    difficulty: 'Beginner',
+    effort: 'Requires completing the FortiGate Operator course and passing the online NSE 3 exam.',
+    badgeId: 'a517e1e0-244c-4425-ac79-a73ee5332df8',
+    verifyUrl: 'https://www.credly.com/badges/a517e1e0-244c-4425-ac79-a73ee5332df8/public_url',
+    skills: ['FortiGate Firewalls', 'Authentication', 'Application Control', 'SSL Inspection', 'Web Filtering', 'VPN']
+  },
+  {
     id: 'fortinet-operator',
     title: 'FortiGate 7.6 Operator',
     issuer: 'Fortinet Training Institute',
@@ -306,5 +320,18 @@ export const certData = [
     badgeId: '55dd99a5-f7ff-41d4-8076-484f2fb80e0d',
     verifyUrl: '#',
     skills: ['Information Assurance', 'Risk Management', 'Security Policies & Audits', 'Access Controls']
+  },
+  {
+    id: 'knowbe4-awareness',
+    title: 'Security Awareness Training',
+    issuer: 'KnowBe4',
+    image: '/certs/knowbe4-awareness.png',
+    modalImage: '/certs/knowbe4-awareness-full.png',
+    issueDate: 'December 2026',
+    description: 'Security awareness course completed during my Telework PH internship, taken together with the shorter KnowBe4 modules Common Threats and Your Role: Internet Security and You.',
+    difficulty: 'Beginner',
+    effort: 'Requires completing the 45-minute 2026 KnowBe4 Security Awareness Training course.',
+    verifyUrl: '#',
+    skills: ['Security Awareness', 'Common Threats', 'Internet Security']
   }
 ];
