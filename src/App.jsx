@@ -34,9 +34,9 @@ function Hero() {
         <div className="hero-copy">
           <h1>When the network goes down, I pick up.</h1>
           <p className="lead">
-            I’m Mark, an IT operations and security intern at Telework PH and a graduating BSIT
-            student in Bulacan, Philippines. I’m looking for a job in IT support, networks or
-            junior security.
+            I’m Mark, a graduating BSIT student in Bulacan, Philippines. I completed a 600-hour
+            IT operations and security internship at Telework PH, and I’m looking for a job in IT
+            support, networks or junior security.
           </p>
           <p className="actions">
             <a className="btn" href={LINKS.resume} {...ext}>Download resume</a>
@@ -282,7 +282,7 @@ function Credentials() {
             <img src={open.img} alt={`Certificate: ${open.title}, ${open.issuer}`} />
             <h3 id="cert-title">{open.title}</h3>
             <p>{open.issuer}, {open.date}</p>
-            <p className="cert-id">Credential ID {open.id}</p>
+            {open.id && <p className="cert-id">Credential ID {open.id}</p>}
             <p className="actions">
               {open.url && <a className="btn" href={open.url} {...ext}>{open.via}</a>}
               <button type="button" className="btn btn-line" onClick={() => ref.current.close()}>Close</button>

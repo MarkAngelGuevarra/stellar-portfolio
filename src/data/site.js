@@ -15,11 +15,11 @@ export const skills = [
 
 export const timeline = [
   {
-    when: 'Aug 2026 to now',
+    when: 'Aug to Dec 2026',
     what: 'IT Operations and Security Intern',
     where: 'Telework PH, San Rafael, Bulacan',
     detail:
-      'I set up and repair workstations for a 24/7 BPO floor, work Level 1 and 2 helpdesk tickets in Slack, handle user access and patching, and help the network team trace LAN and VLAN faults.',
+      'I completed a 600-hour internship. I set up and repaired workstations for a 24/7 BPO floor, worked Level 1 and 2 helpdesk tickets in Slack, handled user access and patching, and helped the network team trace LAN and VLAN faults.',
   },
   {
     when: '2026 to now',

@@ -12,6 +12,7 @@ export const certGroups = [
       c('fortinet-ngfw', 'Introduction to Next Generation Firewall', 'Fortinet', 'Aug 2026', { id: 'FNT-NGFW10-20260831', url: 'https://training.fortinet.com', via: 'Open Fortinet Training' }),
       c('fortinet-cloud', 'Cybersecurity and Cloud Fundamentals', 'Fortinet', 'Aug 2026', { id: 'FNT-CCF10-20260831', url: 'https://training.fortinet.com', via: 'Open Fortinet Training' }),
       c('cisco-cyber', 'Introduction to Cybersecurity', 'Cisco', '2025', credly('437f35d9-be6e-42d4-90f7-3b221725e2d5')),
+      c('knowbe4-awareness', 'Security Awareness Training', 'KnowBe4', 'Dec 2026', {}),
       c('eastwest-cyber', 'Introduction to Cybersecurity 1', 'East West', '2024', { id: '55dd99a5-f7ff-41d4-8076-484f2fb80e0d' }),
     ],
   },
