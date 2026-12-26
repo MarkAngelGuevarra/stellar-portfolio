@@ -1529,4 +1529,18 @@ a, button, .clickable-card {
   border-radius: 10px;
 }
 
+/* Keep the issuer label inside the certificate card */
+.cert-card .cert-header {
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
 
+.cert-card .cert-header h3 {
+  flex: 1 1 55%;
+  min-width: 0;
+  padding-right: 0;
+}
+
+.cert-card .cert-issuer {
+  max-width: 100%;
+}
