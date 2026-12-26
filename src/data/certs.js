@@ -5,6 +5,7 @@ export const certGroups = [
   {
     name: 'Security',
     certs: [
+      c('fortinet-nse3', 'NSE 3 Certified in Cybersecurity', 'Fortinet', 'Aug 2026', credly('a517e1e0-244c-4425-ac79-a73ee5332df8')),
       c('fortinet-operator', 'FortiGate 7.6 Operator', 'Fortinet', 'Sep 2026', { id: '7860897770MA', url: 'https://training.fortinet.com', via: 'Open Fortinet Training' }),
       c('qualys-vmdr', 'Vulnerability Management (VMDR) Specialist', 'Qualys', 'Aug 2026', { id: '34a46083-ca69-4d71-9213-b176aca517bf', url: 'https://www.qualys.com/training/', via: 'Open Qualys Training' }),
       c('google-cyber', 'Google Cybersecurity Professional', 'Google', 'Jul 2026', credly('851998ed-3d5b-4ed3-93b5-63ec5bb29e60')),
