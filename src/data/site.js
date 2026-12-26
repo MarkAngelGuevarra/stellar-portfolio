@@ -48,22 +48,22 @@ export const labs = [
   {
     name: 'Routing',
     href: `${LAB}1_Routing_and_Protocols`,
-    items: ['OSPF skills challenge', 'EIGRP skills challenge', 'Point-to-point OSPFv2', 'Modify single-area OSPFv2', 'EIGRP summary routes', 'Floating static routes', 'VLSM', 'IPv6 configuration', 'IPv6 static routes'],
+    items: ['EIGRP skills challenge', 'Point-to-point OSPFv2', 'Modify single-area OSPFv2', 'OSPF DR and BDR election', 'OSPF default route', 'EIGRP summary routes', 'IPv4 and IPv6 static routes', 'Floating static routes', 'VLSM', 'IPv6 configuration', 'IPv6 static routes'],
   },
   {
     name: 'Switching',
     href: `${LAB}2_Switching_and_LANs`,
-    items: ['Spanning Tree', 'Rapid STP', 'EtherChannel', 'CDP and LLDP', 'STP and HSRP synchronization'],
+    items: ['Spanning Tree', 'Rapid STP', 'EtherChannel', 'CDP and LLDP', 'HSRP', 'STP and HSRP synchronization'],
   },
   {
     name: 'Security',
     href: `${LAB}3_Network_Security`,
-    items: ['GRE over IPsec', 'Configuring VPNs', 'GRE tunnels', 'Configuring GRE', 'Troubleshooting GRE', 'Extended ACLs', 'Numbered standard ACLs', 'DHCP Snooping', 'Dynamic ARP Inspection', 'PPP authentication'],
+    items: ['GRE over IPsec', 'Configuring VPNs', 'GRE tunnels', 'Configuring GRE', 'Two-site VPN (own build)', 'Four-router OSPF (own build)', 'Extended ACLs', 'Extended ACLs, scenario 1', 'Extended ACLs, scenario 2', 'Numbered standard ACLs', 'Named standard ACLs', 'Modifying standard ACLs', 'ACL demonstration', 'Port security', 'Switch security', 'DHCP Snooping', 'Dynamic ARP Inspection'],
   },
   {
     name: 'Services',
     href: `${LAB}5_Miscellaneous_and_Basics`,
-    items: ['DHCPv4', 'DNS', 'Syslog and NTP'],
+    items: ['Configuring DHCPv4', 'Implementing DHCPv4', 'DNS', 'Static NAT', 'Dynamic NAT', 'PAT', 'Configuration backup', 'Basic connectivity'],
   },
 ];
 export const ctfLabs = `${LAB}6_Capture_the_Flag`;
