@@ -352,6 +352,15 @@ function App() {
               <div className="timeline-item">
                 <div className="timeline-dot"></div>
                 <div className="timeline-content glass-panel">
+                  <h3>Philippine Representative, WCHL 2025</h3>
+                  <span className="timeline-date">World Computer Hacker League • ICP Hub Philippines • Jul 2025</span>
+                  <p>Selected by ICP Hub Philippines to represent the country in a global, four-month Web3 hackathon on the Internet Computer.</p>
+                </div>
+              </div>
+
+              <div className="timeline-item">
+                <div className="timeline-dot"></div>
+                <div className="timeline-content glass-panel">
                   <h3>Cybersecurity Analyst</h3>
                   <span className="timeline-date">Recent Focus</span>
                   <p>Specializing in vulnerability management (Qualys VMDR), threat mitigation, TruRisk scoring, and deploying robust IAM protocols to defend enterprise architectures.</p>
