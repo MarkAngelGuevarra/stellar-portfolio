@@ -66,4 +66,5 @@ export const labs = [
     items: ['DHCPv4', 'DNS', 'Syslog and NTP'],
   },
 ];
+export const ctfLabs = `${LAB}6_Capture_the_Flag`;
 export const vmLab = `${LAB}4_CyberOps_and_Industrial`;

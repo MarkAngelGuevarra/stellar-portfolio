@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import Topology from './components/Topology.jsx';
-import { EMAIL, LINKS, skills, timeline, events, labs, vmLab } from './data/site.js';
+import { EMAIL, LINKS, skills, timeline, events, labs, ctfLabs, vmLab } from './data/site.js';
 import { certGroups, certCount } from './data/certs.js';
 
 const ext = { target: '_blank', rel: 'noreferrer' };
@@ -225,6 +225,12 @@ function Labs() {
           </div>
         ))}
       </div>
+      <p className="intro">
+        I designed and solved three Capture the Flag challenges in Packet Tracer: recovering a
+        lost router password, investigating an undocumented router, and repairing VLANs and
+        routing.{' '}
+        <a href={ctfLabs} {...ext}>See the challenges</a>
+      </p>
       <p className="intro">
         I also keep a VirtualBox security lab: Security Onion for monitoring, Kali and
         Parrot for testing, and Metasploitable2 and OWASP BWA as safe targets.{' '}
