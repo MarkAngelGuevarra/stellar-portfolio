@@ -1,17 +1,19 @@
 {
   "name": "stellar-portfolio",
   "private": true,
-  "version": "2.0.0",
+  "version": "3.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "build": "vite build && vite build --ssr src/pro/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
-    "@fontsource-variable/archivo": "^6.0.0",
+    "@fontsource-variable/martian-mono": "^6.0.1",
+    "@fontsource-variable/radio-canada-big": "^6.0.1",
+    "@fontsource/jersey-10": "^6.0.0",
     "@vercel/speed-insights": "^1.2.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"

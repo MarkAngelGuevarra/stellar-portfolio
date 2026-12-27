@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Night shift, Mark Angel Guevarra</title>
+    <meta name="description" content="A small pixel office at night. Walk around, bring five network links back up, and find Mark Angel Guevarra’s work on the way." />
+    <meta name="theme-color" content="#161b30" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://www.markguevarraportfolio.me/office" />
+    <meta property="og:title" content="Take Mark’s night shift" />
+    <meta property="og:description" content="Five links are down. Walk around the office, bring them back up, and find his work on the way." />
+    <meta property="og:image" content="https://www.markguevarraportfolio.me/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="off">
+    <header>
+      <a class="name" href="/">Mark Angel Guevarra</a>
+      <nav class="switch" aria-label="Change view">
+        <a class="key blue" data-key="1" href="/professional/" title="Professional" aria-label="1, Professional">1</a>
+        <a class="key green" data-key="2" href="/console/" title="Console" aria-label="2, Console">2</a>
+        <a class="key orange" data-key="3" href="/office/" title="Night shift" aria-label="3, Night shift" aria-current="page">3</a>
+      </nav>
+    </header>
+    <main>
+      <h1 class="sr">Night shift</h1>
+      <canvas id="game" tabindex="0" role="img" aria-label="Pixel office at night. Use the buttons below to walk to each place."></canvas>
+      <div id="say" role="status" hidden><b></b><p></p></div>
+      <p id="hint">Arrow keys or WASD to walk, E to open. Or tap where you want to go.</p>
+    </main>
+    <nav id="places" aria-label="Walk to"></nav>
+    <dialog id="panel" aria-labelledby="ptitle">
+      <div class="phead"><h2 id="ptitle"></h2><button type="button" id="pclose">Close</button></div>
+      <div id="pbody"></div>
+    </dialog>
+    <noscript><p style="padding:2rem;color:#fff">This page is a game and needs JavaScript. <a href="/professional/">Open the professional page</a> instead.</p></noscript>
+    <script type="module" src="/src/office/main.js"></script>
+  </body>
+</html>

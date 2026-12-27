@@ -3,23 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mark Angel Guevarra, IT support, networks and security</title>
-    <meta name="description" content="Graduating BSIT student in Bulacan, Philippines, with a completed 600-hour IT operations and security internship. See his projects, 42 Cisco labs and 24 certificates." />
-    <meta name="theme-color" content="#ffcb1f" />
+    <title>You’ve reached Mark Angel Guevarra</title>
+    <meta name="description" content="Graduating BSIT student in Bulacan, Philippines, looking for work in IT support, networks or junior security. Press a key: a professional page, a router console, or a small office to explore." />
+    <meta name="theme-color" content="#f3f5f7" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href="https://www.markguevarraportfolio.me/" />
     <link rel="preload" as="image" href="/img/mark-phone.webp" type="image/webp" />
-
     <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://www.markguevarraportfolio.me/" />
-    <meta property="og:title" content="Mark Angel Guevarra" />
-    <meta property="og:description" content="When the network goes down, I pick up. IT support, networks and junior security, Bulacan, Philippines." />
+    <meta property="og:title" content="You’ve reached Mark Angel Guevarra" />
+    <meta property="og:description" content="IT support, networks and security. Press a key to look around." />
     <meta property="og:image" content="https://www.markguevarraportfolio.me/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Mark Angel Guevarra in a phone booth, with the line: When the network goes down, I pick up." />
+    <meta property="og:image:alt" content="Mark in a phone booth, next to four phone keys joined by the wire pairs of an Ethernet cable" />
     <meta name="twitter:card" content="summary_large_image" />
-
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -28,16 +26,30 @@
         "url": "https://www.markguevarraportfolio.me/",
         "image": "https://www.markguevarraportfolio.me/profile.jpg",
         "affiliation": { "@type": "CollegeOrUniversity", "name": "Baliuag University" },
-        "sameAs": [
-          "https://www.linkedin.com/in/markangelguevarra",
-          "https://github.com/MarkAngelGuevarra",
-          "https://dev.to/markyy0411"
-        ]
+        "sameAs": ["https://www.linkedin.com/in/markangelguevarra", "https://github.com/MarkAngelGuevarra", "https://dev.to/markyy0411"]
       }
     </script>
   </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+  <body class="home">
+    <main id="stage">
+      <figure class="booth">
+        <img src="/img/mark-phone.webp" width="960" height="960" fetchpriority="high" alt="Mark in a phone booth, holding the receiver to his ear" />
+      </figure>
+      <canvas id="wires" aria-hidden="true"></canvas>
+      <div class="menu">
+        <h1>You’ve reached <br />Mark.</h1>
+        <p class="lead">I’m Mark Angel Guevarra, a graduating IT student in Bulacan, Philippines. I’m looking for work in IT support, networks or junior security. Press a key to look around.</p>
+        <nav aria-label="Ways to explore">
+          <ul class="opts">
+            <li><a class="opt blue" data-key="1" href="/professional/"><span class="key">1</span><span class="t"><b>Professional</b><span>Experience, projects and certificates on one page</span></span><img src="/img/peek-professional.webp" width="480" height="300" alt="" /></a></li>
+            <li><a class="opt green" data-key="2" href="/console/"><span class="key">2</span><span class="t"><b>Console</b><span>Log in to a router and ask it about me</span></span><img src="/img/peek-console.webp" width="480" height="300" alt="" /></a></li>
+            <li><a class="opt orange" data-key="3" href="/office/"><span class="key">3</span><span class="t"><b>Night shift</b><span>Walk around an office and bring its links back up</span></span><img src="/img/peek-office.webp" width="480" height="300" alt="" /></a></li>
+            <li><a class="opt brown" data-key="0" href="/professional/#contact"><span class="key">0</span><span class="t"><b>Leave a message</b><span>Email, LinkedIn or a short form</span></span></a></li>
+          </ul>
+        </nav>
+        <p class="foot"><a href="/resume.pdf" target="_blank" rel="noreferrer">Download my resume</a><button type="button" id="sound" aria-pressed="true">Key tones on</button></p>
+      </div>
+    </main>
+    <script type="module" src="/src/home/main.js"></script>
   </body>
 </html>

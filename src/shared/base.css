@@ -1,0 +1,53 @@
+@import '@fontsource-variable/radio-canada-big/wght.css';
+
+:root {
+  /* The four colours are the four pairs of a real Ethernet cable. */
+  --blue: #1f56c8;
+  --orange: #e8701a;
+  --green: #17804a;
+  --brown: #74462a;
+  --ink: #14181d;
+  --soft: #4d5761;
+  --line: #c9d0d6;
+  --page: #f3f5f7;
+  --panel: #dfe4e8;
+  --white: #fff;
+  --sans: 'Radio Canada Big Variable', 'Segoe UI', system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5.5rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 1.0625rem/1.55 var(--sans); }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { font-weight: 700; line-height: 1.05; letter-spacing: -0.022em; text-wrap: balance; }
+p { text-wrap: pretty; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 50; background: var(--ink); color: #fff; padding: 0.7rem 1rem; }
+.skip:focus { top: 1rem; }
+
+/* Payphone keys */
+.key {
+  display: grid; place-items: center; flex: none;
+  width: 4rem; height: 4rem; border-radius: 50%;
+  background: radial-gradient(circle at 34% 28%, #fff 0, #eef1f3 34%, #cfd6db 100%);
+  border: 0.3rem solid var(--c, var(--ink));
+  box-shadow: 0 0.22rem 0 0 color-mix(in srgb, var(--c) 72%, #000), inset 0 -0.12rem 0.2rem #0002;
+  font-weight: 700; font-size: 1.65rem; line-height: 1; color: var(--ink);
+  text-decoration: none; transition: transform 90ms, box-shadow 90ms;
+}
+a:active > .key, a.key:active, .is-pressed > .key, .key.is-pressed { transform: translateY(0.18rem); box-shadow: 0 0.04rem 0 0 color-mix(in srgb, var(--c) 72%, #000), inset 0 0.12rem 0.25rem #0004; }
+.blue { --c: var(--blue); } .orange { --c: var(--orange); } .green { --c: var(--green); } .brown { --c: var(--brown); }
+
+/* Small keys for changing mode on every page */
+.switch { display: flex; align-items: center; gap: 0.55rem; }
+.switch .key { width: 2.75rem; height: 2.75rem; font-size: 1.1rem; border-width: 0.2rem; box-shadow: 0 0.14rem 0 0 color-mix(in srgb, var(--c) 72%, #000); }
+.switch .key[aria-current] { background: var(--c); color: #fff; }
+
+#wipe { position: fixed; inset: 0; z-index: 99; pointer-events: none; background: var(--wc, var(--ink)); clip-path: circle(0 at var(--wx, 50%) var(--wy, 50%)); }
+#wipe.go { clip-path: circle(150vmax at var(--wx) var(--wy)); transition: clip-path 420ms cubic-bezier(0.6, 0, 0.9, 0.5); }
+@media (prefers-reduced-motion: reduce) { #wipe.go { transition: none; } *, *::before, *::after { animation: none !important; } }

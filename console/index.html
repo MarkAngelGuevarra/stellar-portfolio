@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
+    <title>Console, Mark Angel Guevarra</title>
+    <meta name="description" content="A router command line that answers questions about Mark Angel Guevarra. Try: show ip interface brief." />
+    <meta name="theme-color" content="#0f3b2b" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://www.markguevarraportfolio.me/console" />
+    <meta property="og:title" content="Log in to Mark’s router" />
+    <meta property="og:description" content="A router command line that answers questions about him. Try: show ip interface brief." />
+    <meta property="og:image" content="https://www.markguevarraportfolio.me/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="con">
+    <a class="skip" href="#cmd">Skip to the command line</a>
+    <header>
+      <a href="/" class="name">Mark’s router</a>
+      <nav class="switch" aria-label="Change view">
+        <a class="key blue" data-key="1" href="/professional/" title="Professional" aria-label="1, Professional">1</a>
+        <a class="key green" data-key="2" href="/console/" title="Console" aria-label="2, Console" aria-current="page">2</a>
+        <a class="key orange" data-key="3" href="/office/" title="Night shift" aria-label="3, Night shift">3</a>
+      </nav>
+    </header>
+    <main>
+      <h1 class="sr">Console</h1>
+      <div id="log" role="log" aria-live="polite" tabindex="-1"></div>
+      <form id="line" autocomplete="off">
+        <label for="cmd" id="prompt">mark-r1&gt;</label>
+        <input id="cmd" type="text" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="Command" />
+      </form>
+      <noscript><p>The console needs JavaScript. <a href="/professional/">Open the professional page</a> instead.</p></noscript>
+    </main>
+    <footer aria-label="Example commands" id="chips"></footer>
+    <script type="module" src="/src/console/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+.con { --bg: #0f3b2b; --fg: #eef5ef; --dim: #a9cbb8; height: 100dvh; display: flex; flex-direction: column; background: var(--bg); color: var(--fg); overflow: hidden; }
+.con :focus-visible { outline-color: #fff; }
+.con header { display: flex; align-items: center; justify-content: space-between; padding: 0.8rem clamp(1rem, 4vw, 3rem); background: repeating-linear-gradient(115deg, #17804a 0 46px, #fbfcfc 46px 58px) bottom / 100% 0.5rem no-repeat, #0b2e21; padding-bottom: 1.3rem; }
+.con .name { font-weight: 700; font-size: 1.2rem; text-decoration: none; padding: 0.5rem 0; }
+.con main { flex: 1; overflow-y: auto; padding: 1.6rem clamp(1rem, 4vw, 3rem) 1rem; font: 400 clamp(0.8rem, 1.02vw, 0.95rem)/1.7 'Martian Mono Variable', ui-monospace, Consolas, monospace; }
+#log { max-width: 78rem; }
+#log:focus { outline: none; }
+#log p { white-space: pre-wrap; overflow-wrap: anywhere; min-height: 1.7em; padding-left: 2ch; text-indent: -2ch; }
+#log p.typed, #log p.caret, #log p.motd { padding-left: 0; text-indent: 0; }
+#log p.typed { margin-top: 1rem; }
+#log p.motd { font-size: 1.35em; font-weight: 700; line-height: 1.4; letter-spacing: -0.03em; }
+#log b, .typed { font-weight: 700; }
+#log a { color: #fff; text-decoration-color: #7fc49e; }
+#log a:hover { background: #fff; color: var(--bg); text-decoration: none; }
+.tbl { overflow-x: auto; margin-top: 0.3rem; }
+#log table { border-collapse: collapse; }
+#log th { text-align: left; font-weight: 400; color: var(--dim); padding: 0.1rem 3ch 0.35rem 0; white-space: nowrap; }
+#log td { padding: 0.16rem 3ch 0.16rem 0; white-space: nowrap; }
+#log td:first-child { font-weight: 700; }
+#log td.warn { color: #ffc66b; font-weight: 700; }
+#log button { background: none; border: 0; padding: 0.15rem 0; font: inherit; color: #fff; text-decoration: underline; text-decoration-color: #7fc49e; text-underline-offset: 0.25em; cursor: pointer; }
+#log button:hover { background: #fff; color: var(--bg); }
+#log dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.1rem 3ch; margin-top: 0.2rem; }
+#log dt { font-weight: 700; }
+#log dd { color: var(--dim); }
+#line { display: flex; gap: 1ch; margin-top: 1rem; }
+#line[hidden] { display: none; }
+#line label { font-weight: 700; }
+#line input { flex: 1; min-width: 0; font: inherit; color: #fff; caret-color: #ffc66b; caret-shape: block; background: none; border: 0; padding: 0; outline: none; }
+#chips { display: flex; gap: 0.6rem; overflow-x: auto; padding: 0.8rem clamp(1rem, 4vw, 3rem) calc(0.8rem + env(safe-area-inset-bottom)); background: #0b2e21; scrollbar-width: none; }
+#chips button { flex: none; min-height: 2.75rem; padding: 0 1rem; border: 1px solid #4f8a6b; background: none; color: var(--fg); font: 500 0.8rem/1 'Martian Mono Variable', monospace; cursor: pointer; }
+#chips button:hover { background: #fff; color: var(--bg); border-color: #fff; }
+@media (max-width: 700px) {
+  .con main { font-size: 0.78rem; }
+  #line input { font-size: 16px; }
+  #log thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #log tr { display: block; padding: 0.35rem 0; border-top: 1px solid #2d5f49; }
+  #log td { display: inline-block; white-space: normal; padding: 0 1.6ch 0 0; }
+  #log td:first-child { display: block; }
+  #log td button { padding: 0.3rem 0; }
+  #log dl { grid-template-columns: minmax(0, 1fr); }
+  #log dd { margin-bottom: 0.4rem; }
+}
